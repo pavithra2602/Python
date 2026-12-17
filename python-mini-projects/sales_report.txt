@@ -1,0 +1,18 @@
+SALES REPORT
+========================================
+Orders        : 5,000
+Total revenue : 2,608,189
+Total profit  : 772,198  (29.6% margin)
+
+Revenue by region:
+  South          763,780  (29.3%)
+  West           760,821  (29.2%)
+  North          594,712  (22.8%)
+  East           488,875  (18.7%)
+
+Revenue by category:
+  Electronics        1,514,338
+  Home & Kitchen       475,369
+  Sports               297,531
+  Clothing             254,057
+  Grocery               66,893
